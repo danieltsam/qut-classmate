@@ -1,21 +1,11 @@
 {
-  "discoveredAt": "2026-10-28T13:45:07.715Z",
+  "discoveredAt": "2027-01-01T09:42:43.090Z",
   "source": "QUT Virtual 4 unit search",
   "periods": [
     {
       "id": "4382869",
       "code": "SEM-2/2027/U",
       "seenOnUnits": 4,
-      "name": "Semester 2, 2027",
-      "campus": "All Campuses",
-      "dateRange": "Jul 2027 to Nov 2027",
-      "year": 2027,
-      "semester": 2
-    },
-    {
-      "id": "4382870",
-      "code": "SEM-2/2027/U",
-      "seenOnUnits": 1,
       "name": "Semester 2, 2027",
       "campus": "All Campuses",
       "dateRange": "Jul 2027 to Nov 2027",
@@ -31,26 +21,6 @@
       "dateRange": "Feb 2027 to Jun 2027",
       "year": 2027,
       "semester": 1
-    },
-    {
-      "id": "4381474",
-      "code": "SEM-2/2026/U",
-      "seenOnUnits": 4,
-      "name": "Semester 2, 2026",
-      "campus": "All Campuses",
-      "dateRange": "Jul 2026 to Nov 2026",
-      "year": 2026,
-      "semester": 2
-    },
-    {
-      "id": "4381475",
-      "code": "SEM-2/2026/U",
-      "seenOnUnits": 1,
-      "name": "Semester 2, 2026",
-      "campus": "All Campuses",
-      "dateRange": "Jul 2026 to Nov 2026",
-      "year": 2026,
-      "semester": 2
     }
   ]
 }
